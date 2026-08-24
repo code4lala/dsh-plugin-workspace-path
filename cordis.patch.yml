@@ -1,0 +1,4 @@
+# Patch for @code4lala/dsh-plugin-workspace-path: inserts the plugin into the web plugin roster.
+- insert:
+    - id: workspace-path
+      name: '@code4lala/dsh-plugin-workspace-path'
