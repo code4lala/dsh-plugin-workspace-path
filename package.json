@@ -1,7 +1,7 @@
 {
   "name": "@code4lala/dsh-plugin-workspace-path",
   "description": "Display the full directory path below each workspace title in the sidebar with line wrapping",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "main": "lib/index.js",
   "exports": {

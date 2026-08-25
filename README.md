@@ -33,9 +33,19 @@ The running dsh web server watches this file and hot-loads the plugin.
 
 - **Host half** (`lib/index.js`): no behavior — everything happens in the browser.
 - **Client half** (`lib/client.js`): reads the workspace list from the
-  `workspaces` client service, then injects a `wkpath-subtitle` element with
-  the workspace path below each sidebar title, kept in sync through a
-  `MutationObserver` plus a subscription to the workspace list.
+  `workspaces` client service and injects a `wkpath-subtitle` element with
+  each workspace's path below its sidebar title, kept in sync through a
+  `MutationObserver` plus a subscription to the workspace list. Rows are
+  matched to workspaces **positionally** (sidebar order equals the workspace
+  list's stable order), so workspaces with identical titles each show their
+  own path — never a collision.
+
+## Changelog
+
+- **1.0.1** — Fix wrong paths when several workspaces share the same title
+  (title-keyed lookup collided; now matched by position). Subtitles also
+  live-update on reorder/rename instead of being written once.
+- **1.0.0** — Initial release.
 
 ## License
 
