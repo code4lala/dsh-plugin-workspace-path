@@ -8,6 +8,10 @@ the web sidebar, with line wrapping.
 
 ![dsh plugin](https://img.shields.io/badge/dsh-client--plugin-blue)
 
+## 效果 / Screenshot
+
+![效果图 — 侧边栏工作区标题下方显示完整路径](效果图.png)
+
 ## Install
 
 Install into your `web` profile:
