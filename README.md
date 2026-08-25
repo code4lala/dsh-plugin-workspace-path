@@ -1,16 +1,19 @@
 # @code4lala/dsh-plugin-workspace-path
 
+[![npm version](https://img.shields.io/npm/v/@code4lala/dsh-plugin-workspace-path)](https://www.npmjs.com/package/@code4lala/dsh-plugin-workspace-path)
+[![dsh plugin](https://img.shields.io/badge/dsh-client--plugin-blue)](https://www.npmjs.com/package/@deepseek-ai/dsh)
+
 A [DeepSeek Harness (dsh)](https://www.npmjs.com/package/@deepseek-ai/dsh) client
 plugin that displays the **full directory path** below each workspace title in
 the web sidebar, with line wrapping.
 
 侧边栏的每个工作区标题下方显示完整的目录路径，自动换行。
 
-![dsh plugin](https://img.shields.io/badge/dsh-client--plugin-blue)
+📦 npm 包主页 / npm package: <https://www.npmjs.com/package/@code4lala/dsh-plugin-workspace-path>
 
 ## 效果 / Screenshot
 
-![效果图 — 侧边栏工作区标题下方显示完整路径](效果图.png)
+![效果图 — 侧边栏工作区标题下方显示完整路径](https://unpkg.com/@code4lala/dsh-plugin-workspace-path/screenshot.png)
 
 ## Install
 
@@ -46,6 +49,9 @@ The running dsh web server watches this file and hot-loads the plugin.
 
 ## Changelog
 
+- **1.0.2** — Bundle `screenshot.png` into the package and reference it via the
+  unpkg CDN so the README renders with the screenshot on npmjs.com; add the npm
+  package link and version badge.
 - **1.0.1** — Fix wrong paths when several workspaces share the same title
   (title-keyed lookup collided; now matched by position). Subtitles also
   live-update on reorder/rename instead of being written once.
